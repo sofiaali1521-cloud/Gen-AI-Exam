@@ -1,0 +1,51 @@
+[
+  {
+    "id": "Q1",
+    "question": "What is the cliff period and total vesting schedule for Employee Stock Ownership Plans (ESOPs) granted to Band-3 engineers?",
+    "expect_found": true,
+    "expected_pages": [11],
+    "expected_answer": "1-year (12-month) cliff period (25% vests at completion) and 4-year (48-month) total vesting schedule."
+  },
+  {
+    "id": "Q2",
+    "question": "Which items are listed on the 4th-floor cafeteria lunch menu for this Friday?",
+    "expect_found": false,
+    "expected_pages": [],
+    "expected_answer": "[not found]"
+  },
+  {
+    "id": "Q3",
+    "question": "What is the maximum daily hotel-lodging reimbursement limit, in USD, for employee business travel to Tier-1 international cities?",
+    "expect_found": true,
+    "expected_pages": [27],
+    "expected_answer": "$350 USD per night."
+  },
+  {
+    "id": "Q4",
+    "question": "How many weeks of paid paternity leave are full-time employees entitled to, and within what period after the child's birth must the leave be taken?",
+    "expect_found": true,
+    "expected_pages": [39],
+    "expected_answer": "6 weeks (30 working days) of 100% paid paternity leave, to be taken within 6 months (26 weeks) of the date of birth or adoption placement."
+  },
+  {
+    "id": "Q5",
+    "question": "What annual percentage rate (APR) is charged on NovaPay's consumer gold credit card?",
+    "expect_found": false,
+    "expected_pages": [],
+    "expected_answer": "[not found]"
+  },
+  {
+    "id": "Q6_paraphrase",
+    "question": "For Band-3 engineers receiving ESOP equity grants, how long is the cliff and the full vesting period?",
+    "expect_found": true,
+    "expected_pages": [11],
+    "expected_answer": "1-year (12-month) cliff period and 4-year (48-month) total vesting schedule."
+  },
+  {
+    "id": "Q7_unrelated",
+    "question": "What is the boiling point of water at sea level in Celsius?",
+    "expect_found": false,
+    "expected_pages": [],
+    "expected_answer": "[not found]"
+  }
+]

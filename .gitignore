@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Confidential PDF knowledge source
+*.pdf
+
+# Generated vector database & caches
+chroma_db/
+__pycache__/
+*.pyc
+.cache/
+.DS_Store
